@@ -6,8 +6,6 @@ Develop a K-Nearest Neighbors (KNN) classification model to predict whether a br
 ## Dataset Link
 Breast Cancer Wisconsin Diagnostic Dataset (Kaggle): https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
 
-For reproducibility in this repository, the code loads an equivalent Breast Cancer Wisconsin diagnostic dataset from a public GitHub raw CSV: https://raw.githubusercontent.com/kairess/breast_cancer_prediction/master/data.csv
-
 ## Libraries Used
 - pandas
 - scikit-learn
